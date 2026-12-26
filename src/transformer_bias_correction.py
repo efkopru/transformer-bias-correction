@@ -1,5 +1,8 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/transformer-bias-correction. Reuse only with credit: see LICENSE.md.
 # %% [markdown]
 # # Project: Transformer-based Temporal Bias Correction for S2S Forecasts
+# 
+# By Esad Kopru, 2026. Reuse only with credit: Esad Kopru, AI in S2S: Transformer Bias Correction, 2026, https://github.com/efkopru/transformer-bias-correction
 # 
 # This project demonstrates a core requirement of the "AI in S2S Research Contractor" position:
 # **Applying transformer-based bias correction to dynamical S2S model output.**

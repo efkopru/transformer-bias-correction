@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Reuse only with credit. If you use any part of this work, give the reference below. LICENSE.md has the rules."
+title: "AI in S2S: Transformer Bias Correction"
+type: software
+abstract: >-
+  A sequence-to-sequence transformer in PyTorch that corrects the bias of a synthetic daily forecast,
+  compared with the raw forecast by root mean squared error.
+authors:
+  - family-names: "Kopru"
+    given-names: "Esad"
+    website: "https://www.ekopru.com/"
+date-released: 2026-06-16
+url: "https://github.com/efkopru/transformer-bias-correction"
+repository-code: "https://github.com/efkopru/transformer-bias-correction"
+license-url: "https://github.com/efkopru/transformer-bias-correction/blob/master/LICENSE.md"

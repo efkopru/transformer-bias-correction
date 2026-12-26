@@ -1,5 +1,7 @@
 # AI in S2S: Transformer Bias Correction
 
+By [Esad Kopru](https://www.ekopru.com/). Reuse only with credit: see [Credit and reuse](#credit-and-reuse).
+
 <div align="center">
   <img src="assets/results.png" alt="Bias Correction Results" width="800">
 </div>
@@ -38,3 +40,11 @@ The trained Transformer successfully removed the systemic biases from the raw dy
 ## View the Interactive Notebook
 The execution logs, code, and output charts are fully visible via GitHub Pages at:
 [https://efkopru.github.io/transformer-bias-correction/](https://efkopru.github.io/transformer-bias-correction/)
+
+## Credit and reuse
+
+© 2026 Esad Kopru. Reuse only with credit. You may quote, copy, share, or adapt any part of this work, including its code, text, figures, and the notebook with its web page, only with this reference:
+
+> Esad Kopru, *AI in S2S: Transformer Bias Correction*, 2026, https://github.com/efkopru/transformer-bias-correction
+
+[LICENSE.md](LICENSE.md) has the full rules, and lists the material from others that needs its own credit.
