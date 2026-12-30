@@ -7,7 +7,7 @@ By [Esad Kopru](https://www.ekopru.com/). Reuse only with credit: see [Credit an
 </div>
 
 ## Overview
-This repository contains a demonstration project designed to fulfill the core requirements of the **Planette AI: S2S Research Contractor** role. It showcases the ability to design, train, and evaluate a Transformer-based deep learning architecture for calibrating and bias-correcting deterministic and probabilistic climate forecasts on Subseasonal-to-Seasonal (S2S) time horizons.
+This demonstration project designs, trains, and evaluates a Transformer that corrects the bias of a simulated daily temperature forecast, as a small example of Subseasonal-to-Seasonal (S2S) calibration.
 
 Dynamical climate models (like NASA's or NCEP CFSv2) often exhibit persistent biases—such as amplitude underestimation or constant offsets—when predicting weeks to months in advance. This project implements a PyTorch Transformer that learns to map raw, biased forecasts into a "ground truth" target sequence (analogous to ERA5 reanalysis data).
 

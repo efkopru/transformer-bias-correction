@@ -4,7 +4,6 @@
 # 
 # By Esad Kopru, 2026. Reuse only with credit: Esad Kopru, AI in S2S: Transformer Bias Correction, 2026, https://github.com/efkopru/transformer-bias-correction
 # 
-# This project demonstrates a core requirement of the "AI in S2S Research Contractor" position:
 # **Applying transformer-based bias correction to dynamical S2S model output.**
 # 
 # We build a simple Transformer model in PyTorch and train it to map biased synthetic raw model outputs to ground truth values.
