@@ -3,8 +3,8 @@ message: "Reuse only with credit. If you use any part of this work, give the ref
 title: "AI in S2S: Transformer Bias Correction"
 type: software
 abstract: >-
-  A sequence-to-sequence transformer in PyTorch that corrects the bias of a synthetic daily forecast,
-  compared with the raw forecast by root mean squared error.
+  A sequence-to-sequence transformer in PyTorch that corrects the bias of a simulated daily temperature
+  forecast, compared with the raw forecast, a straight line and a linear regression.
 authors:
   - family-names: "Kopru"
     given-names: "Esad"
